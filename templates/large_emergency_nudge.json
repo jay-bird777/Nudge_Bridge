@@ -1,0 +1,15 @@
+{
+  "preset": "preset2",
+  "icon": "/Users/Shared/yelpvpn.png",
+  "title": "⚠️ EMERGENCY ALERT",
+  "titlealignment": "center",
+  "message": "🚨 **Immediate Action Required!** 🚨\n\nPlease follow the instructions below *immediately* or contact IT Support.",
+  "button2text": "Acknowledge",
+  "height": 1200,
+  "width": 2000,
+  "messagealignment": "center",
+  "ontop": true,
+  "movable": false,
+  "quitkey": "",
+  "timer": 0
+}

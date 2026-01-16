@@ -1,0 +1,14 @@
+{
+  "preset": "preset2",
+  "icon": "$ICON_PATH",
+  "title": "$TITLE",
+  "titleAlignment": "center",
+  "message": "Please do not forget to submit your timesheets.\n\nTo access your timesheet, click the blue button below.",
+  "messageAlignment": "center",
+  "infotext": "Timely submission helps ensure accurate payroll.",
+  "button1text": "Open Timesheets",
+  "button1action": "$BUTTON1_ACTION",
+  "button2text": "Close",
+  "width": 800,
+  "height": 275
+}

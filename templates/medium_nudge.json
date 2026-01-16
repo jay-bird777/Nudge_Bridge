@@ -1,0 +1,8 @@
+{
+  "preset": "preset2",
+  "title": "Action Needed",
+  "message": "📌 **Deadline in 3 Days**\n\nPlease complete the task before the due date.",
+  "button1text": "Open Task",
+  "button1action": "https://example.com/task",
+  "button2text": "Snooze 1h"
+}
