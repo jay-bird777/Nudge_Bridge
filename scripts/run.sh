@@ -4,10 +4,10 @@
 COMMAND_FILE_ROOT="/var/tmp"
 BACKGROUND_COMMAND_FILE="${COMMAND_FILE_ROOT}/dialog.log"
 DIALOG_JSON="/private/tmp/dialog_config.json"
-ICON_PATH="/Users/Shared/yelpvpn.png"
+ICON_PATH="$HOME/NudgeBridge_Project/branding/yelpvpn.png"
 TITLE="Timesheet Reminder"
 MESSAGE="🔔 Please do not forget to submit your timesheets."
-BUTTON1_ACTION="https://wd5.myworkday.com/yelp/d/pex/home.htmld"
+BUTTON1_ACTION="https://wd5.myworkday.com/yelp/d/pex/home.htmld"https://www.linkedin.com/news/story/mortgage-demand-pops-nearly-29-as-rates-fall-6877836/
 BUTTON2_TEXT="Close"
 
 # --- Create JSON for swiftDialog ---
